@@ -149,6 +149,13 @@ More photos to be added when I have chance to visit there.
 - 中国商飞 ARJ-21 \| COMAC ARJ-21，B-992L静力试验机
 - 29/12/2016，长安校区
 
+> 昆吾御宿自逶迤，紫阁峰阴入渼陂。
+> 
+> ----------
+> 杜甫 《秋兴八首·其八》
+
+照片远景即为秦岭高冠峪、紫阁峪一带。
+
 ### 南京航空航天大学 | NUAA
 
 ![强教5-NUAA](https://s41.ax1x.com/2026/04/23/peRhfFH.png){: .centered; w="720"}
